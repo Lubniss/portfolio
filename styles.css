@@ -295,3 +295,7 @@ html.scrubbing .timeline{opacity:1}
   .js .reveal,.js .burst.reveal,.js .fade{opacity:1;scale:1;translate:0 0;rotate:0deg}
   .bg-tiles img:hover{rotate:0deg;scale:1}
 }
+
+/* black button with a white-and-black shadow, used for the link to the dev portfolio */
+.btn-black{background:var(--black);color:var(--white);box-shadow:5px 5px 0 var(--white),5px 5px 0 3px var(--black)}
+.btn-black:hover,.btn-black:active{box-shadow:2px 2px 0 var(--white),2px 2px 0 3px var(--black)}
